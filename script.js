@@ -17,6 +17,23 @@ function getComputerChoice() {
 }
 
 // GET HUMAN PLAYERS CHOICE
+function getHumanChoice() {
+
+    // ASK THE PLAYER TO ENTER ROCK, PAPER, OR SCISSORS
+    let choice = prompt("Enter rock, paper, or scissors:").toLowerCase();
+
+    // MAKE SURE THE INPUT IS VALID
+    while (choice !== "rock" && choice !== "paper" && choice !== "scissors") {
+        choice = prompt("Invalid choice. Please enter rock, paper, or scissors:").toLowerCase();
+    }
+
+    return choice;
+}
+
+// PLAY THE GAME
+
+
+    // DEFINE THE SCORE VARIABLES
 
     // ASK THE PLAYER TO ENTER ROCK, PAPER, OR SCISSORS
 
