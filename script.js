@@ -31,23 +31,37 @@ function getHumanChoice() {
 }
 
 // PLAY THE GAME
-
-
-    // DEFINE THE SCORE VARIABLES
-
-    // ASK THE PLAYER TO ENTER ROCK, PAPER, OR SCISSORS
-
-    // MAKE SURE THE INPUT IS VALID
-
-// PLAY THE GAME
+function playGame() {
 
     // DEFINE THE SCORE VARIABLES
+let humanScore = 0;
+let computerScore = 0;
 
     // DEFINE A FUNCTION TO PLAY A SINGLE ROUND
+function playRound(humanChoice, computerChoice) {
 
-        // DETERMINE WHO WON
+    // DETERMINE WHO WON
+    if (humanChoice === computerChoice) {
+        console.log("It's a tie!");
+    } else if (
+        (humanChoice === "rock" && computerChoice === "scissors") ||
+        (humanChoice === "paper" && computerChoice === "rock") ||
+        (humanChoice === "scissors" && computerChoice === "paper")
+    ) {
+        console.log(`You win! ${humanChoice} beats ${computerChoice}`);
+        humanScore++;
+    } else {
+        console.log(`Computer wins! ${computerChoice} beats ${humanChoice}`);
+        computerScore++;
+    }
+}
 
     // PLAY 5 ROUNDS
+for (let i = 0; i < 5; i++) {
+    const humanChoice = getHumanChoice();
+    const computerChoice = getComputerChoice();
+    playRound(humanChoice, computerChoice);
+}
 
     // KEEP TRACK OF THE SCORE
 
