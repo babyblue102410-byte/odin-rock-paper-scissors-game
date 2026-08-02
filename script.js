@@ -64,5 +64,18 @@ for (let i = 0; i < 5; i++) {
 }
 
     // KEEP TRACK OF THE SCORE
+    console.log(`Human: ${humanScore}`);
+    console.log(`Computer: ${computerScore}`);
 
     // ANNOUNCE THE WINNER
+    if (humanScore > computerScore) {
+        console.log("You win the game!");
+    } else if (humanScore < computerScore) {
+        console.log("Computer wins the game!");
+    } else {
+        console.log("The game is a tie!");
+    }
+}
+
+// CALL THE PLAY GAME FUNCTION TO START THE GAME
+playGame();
